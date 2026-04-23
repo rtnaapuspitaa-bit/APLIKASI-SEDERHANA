@@ -1,0 +1,13 @@
+Blush Off,Rp 40.000,90
+Micellar Water,Rp 30.000,17
+Kaca,Rp 50.000,50
+Cleansing Balm,Rp 25.000,100
+Eyeliner,Rp 32.000,87
+Cushion,Rp 90.000,654
+Mascara,Rp 65000,15
+Lotion,Rp 15000,20
+Lip Tint,Rp 25000,100
+Lotion,Rp 35000,120
+Pensil Alis,Rp 15000,50
+Parfum,Rp 25000,12
+Sunscreen,Rp 35000,100
